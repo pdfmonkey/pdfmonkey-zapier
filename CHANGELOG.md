@@ -1,6 +1,6 @@
 # CHANGELOG
 
-## Unreleased
+## 5.0.3 (2026-12-14)
 
 - (Chore) Upgrading `zapier-platform-core` from 19.1.0 to 19.4.0 and `zapier-platform-cli` from 19.0.0 to 19.4.0
 - (Chore) Requiring Node 22+ (the CLI requires it since 19.3.0) and running the CI tests on Node 22 only
