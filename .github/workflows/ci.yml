@@ -44,5 +44,5 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Validate Zapier integration
-        run: npm run validate
+      - name: Validate Zapier integration (fails on publishing tasks)
+        run: npm run validate -- --fail-for-publishing
