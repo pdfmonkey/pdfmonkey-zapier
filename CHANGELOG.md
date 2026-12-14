@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## Unreleased
+
+- (Chore) Upgrading `zapier-platform-core` from 19.1.0 to 19.4.0 and `zapier-platform-cli` from 19.0.0 to 19.4.0
+- (Chore) Requiring Node 22+ (the CLI requires it since 19.3.0) and running the CI tests on Node 22 only
+- (Fix) Updating the README, which still referenced the non-existent `zapier test` / `zapier push` commands
+
 ## 5.0.2 (2026-11-03)
 
 - (Fix) Restoring the raw-JSON inputs of Generate Document to `text` fields so data from previous steps can be mapped into them again (the `code` field introduced in 5.0.0 has no mapping button)

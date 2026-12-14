@@ -36,13 +36,16 @@ a `Bearer` token against `https://api.pdfmonkey.io`.
 ## Development
 
 ```bash
-npm install       # install dependencies
-npm test          # run the Jest suite
-zapier test       # run the suite through the Zapier CLI
-zapier push       # push a new version to Zapier
+npm install                 # install dependencies
+npm test                    # run the Jest suite
+npm run validate            # validate the integration with the Zapier CLI
+npx zapier-platform push    # push a new version to Zapier (needs a Zapier login)
 ```
 
-Requires Node 20+ (matches the `zapier-platform-core` Lambda runtime).
+The CLI binary is `zapier-platform`, installed locally as a dev dependency
+(`zapier-platform-cli`), not a global `zapier` command.
+
+Requires Node 22+, as `zapier-platform-cli` 19.3.0 and later require it.
 
 ## Project layout
 
